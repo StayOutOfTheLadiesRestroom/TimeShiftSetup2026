@@ -17,8 +17,8 @@ An automated installer designed to simplify updating the Steam version of TimeSh
 
 ## Credits: (Patches Owners)
 
-* TimeShift Update 1.2 and installation guide by PorcusGrunzus ()
-* Pre-patched TimeShift.exe (https://www.mediafire.com/file/m3hmfyli18r4mty/TimeShift_[STEAM]_Update_1.2.zip/file)
+* TimeShift Update 1.2 and installation guide by PorcusGrunzus (https://www.mediafire.com/file/m3hmfyli18r4mty/TimeShift_[STEAM]_Update_1.2.zip/file)
+* Pre-patched TimeShift.exe (https://community.pcgamingwiki.com/files/file/1722-timeshift-fix-for-startup-crash-with-8-thread-cpu/)
 
 ## Support:
 
