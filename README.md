@@ -1,2 +1,25 @@
-# TimeShiftSetup2026
-TimeShift Setup 2026 is a autoinstaller for TimeShift. Steam never received the official 1.2 update, so this tool applies it for you and replaces TimeShift.exe with a pre-patched build that fixes the startup crash on CPUs with 8 or more threads.
+# TimeShift Setup 2026
+
+An automated installer designed to simplify updating the Steam version of TimeShift to patch 1.2.
+
+## Features:
+
+* TimeShift Update 1.2
+* Pre-patched TimeShift.exe
+* Startup crash fix for CPUs with 8+ threads
+* Automatic game detection
+* Automatic backup
+
+## Requirements:
+
+* TimeShift (Steam version, if GOG version dont install 1.2 patch)
+* Windows
+
+## Credits: (Patches Owners)
+
+* TimeShift Update 1.2 and installation guide by PorcusGrunzus ()
+* Pre-patched TimeShift.exe (https://www.mediafire.com/file/m3hmfyli18r4mty/TimeShift_[STEAM]_Update_1.2.zip/file)
+
+## Support:
+
+* Buy me a game from my steam wishlist: https://store.steampowered.com/wishlist/id/Neuropozyne
